@@ -7,6 +7,7 @@ project uses [Semantic Versioning](https://semver.org).
 ## [0.1.0] - 2026-12-16
 
 ### Added
+
 - `focusing/SKILL.md`: guided Focusing, one question at a time, opt-in only.
 - `checks.md`: 14 synthetic conversation checks including host-tool and crisis cases.
 - `.claude-plugin/` marketplace metadata and `focusing/agents/openai.yaml` explicit-invocation policy.

@@ -24,7 +24,7 @@ Claude Code 플러그인으로 설치:
 또는 `focusing` 폴더를 호스트의 스킬 디렉터리에 복사합니다.
 
 | 호스트 | 경로 |
-|---|---|
+| --- | --- |
 | Claude Code | `~/.claude/skills/focusing` |
 | Codex | `~/.agents/skills/focusing` |
 | OMO / OpenCode | `~/.agents/skills/focusing` |
@@ -38,6 +38,8 @@ Claude Code 플러그인으로 설치:
 이름으로 부르거나 바로 시작합니다.
 
 > /focusing 이 제안을 수락하고 싶은데, 답장을 쓰려고 하면 자꾸 미뤄.
+
+예시 대화:
 
 > **안내자** · 원하면 언제든 건너뛰거나 멈출 수 있어요. 답장을 쓰려는 순간을 떠올리면 어떤 느낌이 오나요?
 >

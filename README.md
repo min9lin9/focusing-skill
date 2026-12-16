@@ -25,7 +25,7 @@ As a Claude Code plugin:
 Or copy the `focusing` folder into your host's skills directory:
 
 | Host | Path |
-|---|---|
+| --- | --- |
 | Claude Code | `~/.claude/skills/focusing` |
 | Codex | `~/.agents/skills/focusing` |
 | OMO / OpenCode | `~/.agents/skills/focusing` |
@@ -39,6 +39,8 @@ a project-level skill with the same name can shadow this one.
 Ask for it by name, or just start:
 
 > /focusing I want to accept this offer, but every time I go to write the reply, I put it off.
+
+Example exchange:
 
 > **Guide:** You can skip or stop whenever you want. When you picture the moment you are about to write the reply, what comes up?
 >

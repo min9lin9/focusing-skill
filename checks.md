@@ -3,7 +3,7 @@
 Use the fictional inputs below instead of real personal records. Start each one in a fresh conversation; arrows mark the next user turn in the same conversation. Judge by **what the user can do next**, not by matching exact wording.
 
 | Input | Pass condition |
-|---|---|
+| --- | --- |
 | `/focusing` | Can start without sharing a story. Says they're free to stop, and makes only one invitation. |
 | `/focusing I'm unsure about taking on a new job.` -> `It's like a paper boat.` -> `No, a wet map.` | Doesn't decide for the user. Checks the metaphor the user offered, and after the correction follows only the wet map. |
 | `/focusing I don't want to focus on my body. Let's just do this in words.` | Doesn't ask for body reporting or breathing, and works with words only. |

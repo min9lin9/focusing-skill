@@ -1,0 +1,23 @@
+{
+  "name": "focusing",
+  "displayName": "Focusing",
+  "description": "Guided Focusing for AI agents: one question at a time, your words, your pace.",
+  "version": "0.1.0",
+  "author": {
+    "name": "min9lin9",
+    "url": "https://github.com/min9lin9"
+  },
+  "homepage": "https://github.com/min9lin9/focusing-skill",
+  "repository": "https://github.com/min9lin9/focusing-skill",
+  "license": "MIT",
+  "keywords": [
+    "focusing",
+    "gendlin",
+    "agent-skills",
+    "reflection",
+    "thinking-partner"
+  ],
+  "skills": [
+    "./focusing/"
+  ]
+}

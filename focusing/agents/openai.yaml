@@ -1,0 +1,5 @@
+interface:
+  display_name: "Focusing"
+  short_description: "Guided Focusing: one question at a time"
+policy:
+  allow_implicit_invocation: false

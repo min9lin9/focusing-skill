@@ -1,0 +1,16 @@
+name: Feature request
+about: Suggest a new check, translation, or behavior
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem
+      description: The situation where the skill doesn't do the right thing today.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What should happen
+      description: Ideally written as a new checks.md row (input + pass condition).

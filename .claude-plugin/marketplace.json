@@ -1,0 +1,15 @@
+{
+  "name": "min9lin9-focusing",
+  "owner": {
+    "name": "min9lin9"
+  },
+  "description": "Focusing skills for AI agents",
+  "plugins": [
+    {
+      "name": "focusing",
+      "source": "./",
+      "description": "Guided Focusing for AI agents: one question at a time, your words, your pace.",
+      "category": "thinking-partner"
+    }
+  ]
+}

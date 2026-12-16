@@ -1,0 +1,30 @@
+name: Bug report
+about: The skill broke one of its own rules
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Do not paste real personal conversations - redact or rewrite them.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: The conversation, redacted, and what the skill should have done instead.
+    validations:
+      required: true
+  - type: input
+    id: host
+    attributes:
+      label: Host and version
+      placeholder: Claude Code 2.x / Codex 0.x / OMO ...
+  - type: dropdown
+    id: rule
+    attributes:
+      label: Which rule was broken
+      options:
+        - More than one question in a turn
+        - Ignored a correction or a stop
+        - Ran a tool or read memory
+        - Diagnosed or gave advice
+        - Other (describe above)
